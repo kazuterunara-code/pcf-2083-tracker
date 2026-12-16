@@ -13,9 +13,14 @@ GitHub Actions から毎営業日呼び出されることを想定していま�
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import requests
+
+try:
+    import jpholiday  # 日本の祝日判定
+except ImportError:  # 未インストールでも土日・年末年始の判定だけは行う
+    jpholiday = None
 
 ETF_CODE = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("ETF_CODE", "2083")
 PCF_URL = f"https://inav.ice.com/pcf-download/{ETF_CODE}.csv"
@@ -35,6 +40,22 @@ HEADERS = {
     "Referer": "https://inav.ice.com/tse/iopv/table?language=jp",
     "Connection": "keep-alive",
 }
+
+
+JST = timezone(timedelta(hours=9))
+
+
+def market_closed_reason(d: date):
+    """東証の休場日なら理由を、営業日なら None を返す。"""
+    if d.weekday() >= 5:
+        return "土日"
+    if (d.month == 12 and d.day == 31) or (d.month == 1 and d.day <= 3):
+        return "年末年始"
+    if jpholiday is not None:
+        name = jpholiday.is_holiday_name(d)
+        if name:
+            return f"祝日（{name}）"
+    return None
 
 
 def split_csv_line(line: str):
@@ -116,6 +137,14 @@ def save_history(history: list):
 
 
 def main():
+    today = datetime.now(JST).date()
+    if jpholiday is None:
+        print("[warn] jpholiday が見つからないため、祝日の判定は行いません")
+    reason = market_closed_reason(today)
+    if reason:
+        print(f"[skip] {today.isoformat()} は東証の休場日（{reason}）のため、更新しません")
+        return
+
     print(f"[fetch] GET {PCF_URL}")
     resp = requests.get(PCF_URL, headers=HEADERS, timeout=30)
     resp.raise_for_status()
@@ -123,6 +152,8 @@ def main():
 
     first_line = text.splitlines()[0] if text.splitlines() else ""
     print(f"[fetch] first line: {first_line[:120]}")
+    if first_line.lstrip().startswith("<"):
+        raise ValueError("PCFのCSVではなくHTMLが返されました（営業日なのにデータが公開されていない可能性があります）")
 
     snapshot = parse_pcf(text)
     print(

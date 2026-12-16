@@ -20,7 +20,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install requests
+        run: pip install requests jpholiday
 
       - name: Fetch latest PCF and update history
         run: python scripts/fetch_and_update.py
