@@ -94,4 +94,18 @@ Branch を **`main`** / **`/ (root)`** にして「Save」。
 | `scripts/fetch_and_update.py` | PCFを取得・解析し `data/history.json` に追記するPythonスクリプト |
 | `.github/workflows/daily.yml` | 毎営業日16:00 JSTにスクリプトを実行するGitHub Actions設定 |
 | `data/history.json` | 日付ごとの組入銘柄スナップショットの履歴（自動更新される） |
+| `scripts/compute_changes.py` | `data/history.json` から、1口あたりの保有株数で前日比と急な買い増しの候補を計算するスクリプト |
+| `data/changes.json` | 計算結果（機械向け）。Actionsが毎回書き直す |
+| `data/changes.md` | 計算結果の要約（人とClaudeが読む）。Actionsが毎回書き直す |
 | `index.html` | `data/history.json` を読み込んで表示するダッシュボード（GitHub Pagesで公開） |
+
+---
+
+## 売買の変化の自動計算（changes.json / changes.md）
+
+毎回の取得のあとに `scripts/compute_changes.py` が動き、次の2つを計算します。Claudeの定期タスクは、この結果を読んで文章やスライドを作るだけにして、同じ計算を毎回しなくて済むようにするためのものです。
+
+- **前日比**：最新と1つ前の記録を比べ、新規・除外・1口あたり株数で±20%以上の増減・現金比率の変化を出します（毎朝の売買メモと同じ基準）。
+- **急な買い増しの候補**：直前に±3%以内で15営業日以上（記録のある日で数えます）動かず、そのあと直近5営業日のどこかで1日に15%を超えて増えた銘柄（毎週土曜のチェックと同じ基準）。動かなかった期間が長く、増え方の大きい順に並べます。
+
+基準の数字はスクリプトの冒頭で変えられます。取り上げ済みの銘柄を除く判断や、なぜその銘柄かの見立ては、これまでどおりClaudeが行います。

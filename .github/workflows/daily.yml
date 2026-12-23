@@ -25,11 +25,15 @@ jobs:
       - name: Fetch latest PCF and update history
         run: python scripts/fetch_and_update.py
 
+      - name: Compute changes (前日比と急な買い増しの候補)
+        # 1口あたりの保有株数で前日比と急な買い増しの候補を計算し、data/changes.json と data/changes.md に書く
+        run: python scripts/compute_changes.py
+
       - name: Commit and push if changed
         run: |
           git config user.name "pcf-tracker-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/history.json
+          git add data/history.json data/changes.json data/changes.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
