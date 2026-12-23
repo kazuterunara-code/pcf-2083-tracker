@@ -1,0 +1,70 @@
+{
+  "data_fetched_at": "2026-12-23T07:50:38+00:00",
+  "prev_date": "2026-12-22",
+  "latest_date": "2026-12-23",
+  "rules": {
+    "daily_change_threshold_pct": 20.0,
+    "quiet_band_pct": 3.0,
+    "quiet_min_days": 15,
+    "surge_threshold_pct": 15.0,
+    "surge_lookback_days": 5
+  },
+  "daily": {
+    "new": [],
+    "removed": [],
+    "changed": [
+      {
+        "code": "5803",
+        "name": "FUJIKURA",
+        "change_pct": -93.5,
+        "weight_pct": 0.01
+      },
+      {
+        "code": "6857",
+        "name": "ADVANTEST CORP",
+        "change_pct": -50.0,
+        "weight_pct": 0.15
+      },
+      {
+        "code": "8035",
+        "name": "TOKYO ELECTRON",
+        "change_pct": -50.0,
+        "weight_pct": 0.15
+      },
+      {
+        "code": "3563",
+        "name": "FOOD & LIFE COMPAN",
+        "change_pct": 25.5,
+        "weight_pct": 0.89
+      }
+    ],
+    "cash_weight_pct": {
+      "prev": 2.3,
+      "last": 3.59
+    }
+  },
+  "surge_candidates": [
+    {
+      "code": "3563",
+      "name": "FOOD & LIFE COMPAN",
+      "surge_date": "2026-12-23",
+      "surge_pct": 25.5,
+      "quiet_days": 24,
+      "shares_before": 5500.0,
+      "shares_after": 6900.0,
+      "weight_pct_after": 0.89,
+      "weight_pct_latest": 0.89
+    },
+    {
+      "code": "8111",
+      "name": "GOLDWIN INC",
+      "surge_date": "2026-12-17",
+      "surge_pct": 33.3,
+      "quiet_days": 19,
+      "shares_before": 6600.0,
+      "shares_after": 8800.0,
+      "weight_pct_after": 0.5,
+      "weight_pct_latest": 0.47
+    }
+  ]
+}
