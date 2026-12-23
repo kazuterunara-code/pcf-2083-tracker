@@ -60500,5 +60500,498 @@
       }
     },
     "fetched_at": "2026-12-22T07:50:36+00:00"
+  },
+  {
+    "fund_date": "20261223",
+    "cash": 136545056.0,
+    "shares_outstanding": 996000,
+    "total_fund_value": 3799979306.0,
+    "cash_weight_pct": 3.5933105157810035,
+    "holdings": {
+      "1605": {
+        "name": "INPEX CORPORATION",
+        "shares": 25500.0,
+        "price": 3326.0,
+        "value": 84813000.0,
+        "weight_pct": 2.231933207269945
+      },
+      "1812": {
+        "name": "KAJIMA CORP",
+        "shares": 23800.0,
+        "price": 5102.0,
+        "value": 121427600.0,
+        "weight_pct": 3.195480559809133
+      },
+      "1925": {
+        "name": "DAIWA HOUSE INDS",
+        "shares": 9200.0,
+        "price": 2345.5,
+        "value": 21578600.0,
+        "weight_pct": 0.5678609871882286
+      },
+      "1944": {
+        "name": "KINDEN CORP",
+        "shares": 7500.0,
+        "price": 6619.0,
+        "value": 49642500.0,
+        "weight_pct": 1.3063886932651627
+      },
+      "2726": {
+        "name": "PAL GROUP HOLDINGS",
+        "shares": 48800.0,
+        "price": 1364.0,
+        "value": 66563200.0,
+        "weight_pct": 1.7516726971354721
+      },
+      "285A": {
+        "name": "KIOXIA HLDGS CORP",
+        "shares": 24000.0,
+        "price": 9150.0,
+        "value": 219600000.0,
+        "weight_pct": 5.778978839523186
+      },
+      "2875": {
+        "name": "TOYO SUISAN KAISHA",
+        "shares": 300.0,
+        "price": 11260.0,
+        "value": 3378000.0,
+        "weight_pct": 0.08889522094676376
+      },
+      "3038": {
+        "name": "KOBE BUSSAN CO LTD",
+        "shares": 17100.0,
+        "price": 2790.5,
+        "value": 47717550.0,
+        "weight_pct": 1.2557318384512275
+      },
+      "3064": {
+        "name": "MONOTARO CO.LTD",
+        "shares": 105800.0,
+        "price": 2356.5,
+        "value": 249317700.0,
+        "weight_pct": 6.56102783523948
+      },
+      "3563": {
+        "name": "FOOD & LIFE COMPAN",
+        "shares": 6900.0,
+        "price": 4923.0,
+        "value": 33968700.0,
+        "weight_pct": 0.8939180259841131
+      },
+      "3774": {
+        "name": "INTERNET INITIATIV",
+        "shares": 8300.0,
+        "price": 4203.0,
+        "value": 34884900.0,
+        "weight_pct": 0.918028683601468
+      },
+      "3891": {
+        "name": "NIPPON KODOSHI",
+        "shares": 8600.0,
+        "price": 5610.0,
+        "value": 48246000.0,
+        "weight_pct": 1.2696384931313098
+      },
+      "4022": {
+        "name": "RASA INDUSTRIES",
+        "shares": 12400.0,
+        "price": 1445.0,
+        "value": 17918000.0,
+        "weight_pct": 0.47152888363650475
+      },
+      "4063": {
+        "name": "SHIN-ETSU CHEMICAL",
+        "shares": 3300.0,
+        "price": 5540.0,
+        "value": 18282000.0,
+        "weight_pct": 0.48110788317014064
+      },
+      "4403": {
+        "name": "NOF CORP",
+        "shares": 25700.0,
+        "price": 2716.0,
+        "value": 69801200.0,
+        "weight_pct": 1.8368836874923762
+      },
+      "4519": {
+        "name": "CHUGAI PHARM CO",
+        "shares": 13500.0,
+        "price": 7322.0,
+        "value": 98847000.0,
+        "weight_pct": 2.6012510079706206
+      },
+      "4543": {
+        "name": "TERUMO CORP",
+        "shares": 39000.0,
+        "price": 2639.0,
+        "value": 102921000.0,
+        "weight_pct": 2.7084621181355453
+      },
+      "4568": {
+        "name": "DAIICHI SANKYO COM",
+        "shares": 35500.0,
+        "price": 2998.0,
+        "value": 106429000.0,
+        "weight_pct": 2.800778410344322
+      },
+      "4661": {
+        "name": "ORIENTAL LAND CO",
+        "shares": 1900.0,
+        "price": 3544.0,
+        "value": 6733600.0,
+        "weight_pct": 0.17720096499914992
+      },
+      "4666": {
+        "name": "PARK 24 CO LTD",
+        "shares": 6800.0,
+        "price": 1841.5,
+        "value": 12522200.0,
+        "weight_pct": 0.3295333735167451
+      },
+      "4684": {
+        "name": "OBIC CO LTD",
+        "shares": 12700.0,
+        "price": 6859.0,
+        "value": 87109300.0,
+        "weight_pct": 2.2923624837234837
+      },
+      "4686": {
+        "name": "JUSTSYSTEMS CORP",
+        "shares": 1600.0,
+        "price": 4915.0,
+        "value": 7864000.0,
+        "weight_pct": 0.20694849541899057
+      },
+      "4919": {
+        "name": "MILBON CO LTD",
+        "shares": 16600.0,
+        "price": 3785.0,
+        "value": 62831000.0,
+        "weight_pct": 1.653456372796363
+      },
+      "5076": {
+        "name": "INFRONEER HLDGS IN",
+        "shares": 8300.0,
+        "price": 2415.0,
+        "value": 20044500.0,
+        "weight_pct": 0.5274897147031989
+      },
+      "5101": {
+        "name": "YOKOHAMA RUBBER CO",
+        "shares": 9100.0,
+        "price": 7630.0,
+        "value": 69433000.0,
+        "weight_pct": 1.8271941610410445
+      },
+      "5334": {
+        "name": "NITERRA CO LTD",
+        "shares": 6300.0,
+        "price": 3837.0,
+        "value": 24173100.0,
+        "weight_pct": 0.636137674798169
+      },
+      "5423": {
+        "name": "TOKYO STEEL MFG",
+        "shares": 43800.0,
+        "price": 1665.0,
+        "value": 72927000.0,
+        "weight_pct": 1.919142030190835
+      },
+      "5631": {
+        "name": "JAPAN STEEL WORKS",
+        "shares": 13400.0,
+        "price": 5566.0,
+        "value": 74584400.0,
+        "weight_pct": 1.96275805718822
+      },
+      "5803": {
+        "name": "FUJIKURA",
+        "shares": 200.0,
+        "price": 2403.0,
+        "value": 480600.0,
+        "weight_pct": 0.01264743729633353
+      },
+      "5991": {
+        "name": "NHK SPRING CO LTD",
+        "shares": 4100.0,
+        "price": 2895.5,
+        "value": 11871550.0,
+        "weight_pct": 0.312410911850371
+      },
+      "6005": {
+        "name": "MIURA CO LTD",
+        "shares": 24600.0,
+        "price": 2886.0,
+        "value": 70995600.0,
+        "weight_pct": 1.8683154376104385
+      },
+      "6055": {
+        "name": "JAPAN MATERIAL CO",
+        "shares": 7200.0,
+        "price": 1744.0,
+        "value": 12556800.0,
+        "weight_pct": 0.33044390479109625
+      },
+      "6088": {
+        "name": "SIGMAXYZ HOLDINGS",
+        "shares": 24000.0,
+        "price": 676.0,
+        "value": 16224000.0,
+        "weight_pct": 0.4269496934991993
+      },
+      "6098": {
+        "name": "RECRUIT HLDGS CO L",
+        "shares": 3800.0,
+        "price": 16300.0,
+        "value": 61940000.0,
+        "weight_pct": 1.6300088766851826
+      },
+      "6134": {
+        "name": "FUJI CORPORATION",
+        "shares": 2500.0,
+        "price": 5348.0,
+        "value": 13370000.0,
+        "weight_pct": 0.3518440213316256
+      },
+      "6301": {
+        "name": "KOMATSU",
+        "shares": 1800.0,
+        "price": 6109.0,
+        "value": 10996200.0,
+        "weight_pct": 0.28937526008727166
+      },
+      "6361": {
+        "name": "EBARA CORP",
+        "shares": 1200.0,
+        "price": 3706.0,
+        "value": 4447200.0,
+        "weight_pct": 0.11703221628017993
+      },
+      "6367": {
+        "name": "DAIKIN INDUSTRIES",
+        "shares": 1500.0,
+        "price": 23720.0,
+        "value": 35580000.0,
+        "weight_pct": 0.9363208884801226
+      },
+      "6480": {
+        "name": "NIPPON THOMPSON CO",
+        "shares": 13300.0,
+        "price": 1676.0,
+        "value": 22290800.0,
+        "weight_pct": 0.586603194517502
+      },
+      "6501": {
+        "name": "HITACHI",
+        "shares": 14800.0,
+        "price": 5896.0,
+        "value": 87260800.0,
+        "weight_pct": 2.296349347540368
+      },
+      "6504": {
+        "name": "FUJI ELECTRIC CO.",
+        "shares": 900.0,
+        "price": 12535.0,
+        "value": 11281500.0,
+        "weight_pct": 0.29688319571075056
+      },
+      "6702": {
+        "name": "FUJITSU",
+        "shares": 28900.0,
+        "price": 4104.0,
+        "value": 118605600.0,
+        "weight_pct": 3.12121699749067
+      },
+      "6758": {
+        "name": "SONY GROUP CORPORA",
+        "shares": 33300.0,
+        "price": 4258.0,
+        "value": 141791400.0,
+        "weight_pct": 3.731372951850491
+      },
+      "6762": {
+        "name": "TDK CORP",
+        "shares": 1800.0,
+        "price": 2568.0,
+        "value": 4622400.0,
+        "weight_pct": 0.1216427677040618
+      },
+      "6845": {
+        "name": "AZBIL CORP",
+        "shares": 10000.0,
+        "price": 1680.0,
+        "value": 16800000.0,
+        "weight_pct": 0.4421076707831945
+      },
+      "6857": {
+        "name": "ADVANTEST CORP",
+        "shares": 200.0,
+        "price": 28885.0,
+        "value": 5777000.0,
+        "weight_pct": 0.15202714369729253
+      },
+      "6861": {
+        "name": "KEYENCE CORP",
+        "shares": 8000.0,
+        "price": 15600.0,
+        "value": 124800000.0,
+        "weight_pct": 3.284228411532302
+      },
+      "6954": {
+        "name": "FANUC CORP",
+        "shares": 12600.0,
+        "price": 6154.0,
+        "value": 77540400.0,
+        "weight_pct": 2.0405479544998344
+      },
+      "6961": {
+        "name": "ENPLAS CORP",
+        "shares": 5900.0,
+        "price": 9140.0,
+        "value": 53926000.0,
+        "weight_pct": 1.419112991348485
+      },
+      "6981": {
+        "name": "MURATA MFG CO",
+        "shares": 2700.0,
+        "price": 5476.0,
+        "value": 14785200.0,
+        "weight_pct": 0.38908632940855287
+      },
+      "7202": {
+        "name": "ISUZU MOTORS",
+        "shares": 57000.0,
+        "price": 2187.0,
+        "value": 124659000.0,
+        "weight_pct": 3.280517865009658
+      },
+      "7203": {
+        "name": "TOYOTA MOTOR CORP",
+        "shares": 52300.0,
+        "price": 3573.0,
+        "value": 186867900.0,
+        "weight_pct": 4.91760309602065
+      },
+      "7532": {
+        "name": "PAN PACIFIC INTL H",
+        "shares": 5600.0,
+        "price": 745.0,
+        "value": 4172000.0,
+        "weight_pct": 0.10979007157782665
+      },
+      "7550": {
+        "name": "ZENSHO HOLDINGS",
+        "shares": 5100.0,
+        "price": 11855.0,
+        "value": 60460500.0,
+        "weight_pct": 1.5910744541301984
+      },
+      "7730": {
+        "name": "MANI INC",
+        "shares": 30700.0,
+        "price": 1554.0,
+        "value": 47707800.0,
+        "weight_pct": 1.2554752581065767
+      },
+      "7741": {
+        "name": "HOYA CORP",
+        "shares": 1100.0,
+        "price": 24955.0,
+        "value": 27450500.0,
+        "weight_pct": 0.7223855129067905
+      },
+      "7936": {
+        "name": "ASICS CORP",
+        "shares": 31600.0,
+        "price": 3903.0,
+        "value": 123334800.0,
+        "weight_pct": 3.2456703068161388
+      },
+      "8001": {
+        "name": "ITOCHU CORP",
+        "shares": 8200.0,
+        "price": 2361.0,
+        "value": 19360200.0,
+        "weight_pct": 0.5094817218986192
+      },
+      "8015": {
+        "name": "TOYOTA TSUSHO CORP",
+        "shares": 1900.0,
+        "price": 6256.0,
+        "value": 11886400.0,
+        "weight_pct": 0.312801703452224
+      },
+      "8035": {
+        "name": "TOKYO ELECTRON",
+        "shares": 700.0,
+        "price": 8270.0,
+        "value": 5789000.0,
+        "weight_pct": 0.1523429348907091
+      },
+      "8053": {
+        "name": "SUMITOMO CORP",
+        "shares": 28500.0,
+        "price": 1671.5,
+        "value": 47637750.0,
+        "weight_pct": 1.2536318270150073
+      },
+      "8111": {
+        "name": "GOLDWIN INC",
+        "shares": 8800.0,
+        "price": 2024.0,
+        "value": 17811200.0,
+        "weight_pct": 0.4687183420150973
+      },
+      "8306": {
+        "name": "MITSUBISHI UFJ FIN",
+        "shares": 8800.0,
+        "price": 3042.0,
+        "value": 26769600.0,
+        "weight_pct": 0.7044669942736788
+      },
+      "8750": {
+        "name": "DAIICHI LIFE GP",
+        "shares": 9000.0,
+        "price": 1750.5,
+        "value": 15754500.0,
+        "weight_pct": 0.41459436305677605
+      },
+      "8766": {
+        "name": "TOKIO MARINE HLDG",
+        "shares": 47400.0,
+        "price": 580.0,
+        "value": 27492000.0,
+        "weight_pct": 0.7234776241173562
+      },
+      "8830": {
+        "name": "SUMITOMO RLTY&DEV",
+        "shares": 26500.0,
+        "price": 3688.0,
+        "value": 97732000.0,
+        "weight_pct": 2.5719087429156646
+      },
+      "9830": {
+        "name": "TRUSCO NAKAYAMA",
+        "shares": 23300.0,
+        "price": 2432.0,
+        "value": 56665600.0,
+        "weight_pct": 1.4912081208054875
+      },
+      "9983": {
+        "name": "FAST RETAILING CO",
+        "shares": 100.0,
+        "price": 77250.0,
+        "value": 7725000.0,
+        "weight_pct": 0.2032905807619153
+      },
+      "9984": {
+        "name": "SOFTBANK GROUP CO",
+        "shares": 600.0,
+        "price": 4429.0,
+        "value": 2657400.0,
+        "weight_pct": 0.06993195978209887
+      }
+    },
+    "fetched_at": "2026-12-23T07:50:38+00:00"
   }
 ]
