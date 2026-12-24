@@ -1,7 +1,7 @@
 {
-  "data_fetched_at": "2026-12-23T07:50:38+00:00",
-  "prev_date": "2026-12-22",
-  "latest_date": "2026-12-23",
+  "data_fetched_at": "2026-12-24T07:50:36+00:00",
+  "prev_date": "2026-12-23",
+  "latest_date": "2026-12-24",
   "rules": {
     "daily_change_threshold_pct": 20.0,
     "quiet_band_pct": 3.0,
@@ -14,33 +14,63 @@
     "removed": [],
     "changed": [
       {
-        "code": "5803",
-        "name": "FUJIKURA",
-        "change_pct": -93.5,
-        "weight_pct": 0.01
+        "code": "8035",
+        "name": "TOKYO ELECTRON",
+        "change_pct": -85.7,
+        "weight_pct": 0.02
+      },
+      {
+        "code": "5334",
+        "name": "NITERRA CO LTD",
+        "change_pct": -68.3,
+        "weight_pct": 0.2
+      },
+      {
+        "code": "8001",
+        "name": "ITOCHU CORP",
+        "change_pct": -59.8,
+        "weight_pct": 0.2
       },
       {
         "code": "6857",
         "name": "ADVANTEST CORP",
         "change_pct": -50.0,
-        "weight_pct": 0.15
+        "weight_pct": 0.07
       },
       {
-        "code": "8035",
-        "name": "TOKYO ELECTRON",
-        "change_pct": -50.0,
-        "weight_pct": 0.15
+        "code": "8306",
+        "name": "MITSUBISHI UFJ FIN",
+        "change_pct": -43.2,
+        "weight_pct": 0.4
       },
       {
-        "code": "3563",
-        "name": "FOOD & LIFE COMPAN",
-        "change_pct": 25.5,
-        "weight_pct": 0.89
+        "code": "4684",
+        "name": "OBIC CO LTD",
+        "change_pct": -42.5,
+        "weight_pct": 1.31
+      },
+      {
+        "code": "6981",
+        "name": "MURATA MFG CO",
+        "change_pct": -33.3,
+        "weight_pct": 0.25
+      },
+      {
+        "code": "6098",
+        "name": "RECRUIT HLDGS CO L",
+        "change_pct": -31.6,
+        "weight_pct": 1.13
+      },
+      {
+        "code": "8015",
+        "name": "TOYOTA TSUSHO CORP",
+        "change_pct": -31.6,
+        "weight_pct": 0.21
       }
     ],
     "cash_weight_pct": {
-      "prev": 2.3,
-      "last": 3.59
+      "prev": 3.59,
+      "last": 6.35
     }
   },
   "surge_candidates": [
@@ -53,18 +83,7 @@
       "shares_before": 5500.0,
       "shares_after": 6900.0,
       "weight_pct_after": 0.89,
-      "weight_pct_latest": 0.89
-    },
-    {
-      "code": "8111",
-      "name": "GOLDWIN INC",
-      "surge_date": "2026-12-17",
-      "surge_pct": 33.3,
-      "quiet_days": 19,
-      "shares_before": 6600.0,
-      "shares_after": 8800.0,
-      "weight_pct_after": 0.5,
-      "weight_pct_latest": 0.47
+      "weight_pct_latest": 0.99
     }
   ]
 }
