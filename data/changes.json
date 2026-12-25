@@ -1,7 +1,7 @@
 {
-  "data_fetched_at": "2026-12-24T07:50:36+00:00",
-  "prev_date": "2026-12-23",
-  "latest_date": "2026-12-24",
+  "data_fetched_at": "2026-12-25T07:50:39+00:00",
+  "prev_date": "2026-12-24",
+  "latest_date": "2026-12-25",
   "rules": {
     "daily_change_threshold_pct": 20.0,
     "quiet_band_pct": 3.0,
@@ -10,67 +10,31 @@
     "surge_lookback_days": 5
   },
   "daily": {
-    "new": [],
+    "new": [
+      {
+        "code": "4507",
+        "name": "SHIONOGI & CO",
+        "weight_pct": 1.19
+      }
+    ],
     "removed": [],
     "changed": [
       {
-        "code": "8035",
-        "name": "TOKYO ELECTRON",
-        "change_pct": -85.7,
-        "weight_pct": 0.02
+        "code": "7741",
+        "name": "HOYA CORP",
+        "change_pct": 200.0,
+        "weight_pct": 2.15
       },
       {
-        "code": "5334",
-        "name": "NITERRA CO LTD",
-        "change_pct": -68.3,
-        "weight_pct": 0.2
-      },
-      {
-        "code": "8001",
-        "name": "ITOCHU CORP",
-        "change_pct": -59.8,
-        "weight_pct": 0.2
-      },
-      {
-        "code": "6857",
-        "name": "ADVANTEST CORP",
-        "change_pct": -50.0,
-        "weight_pct": 0.07
-      },
-      {
-        "code": "8306",
-        "name": "MITSUBISHI UFJ FIN",
-        "change_pct": -43.2,
-        "weight_pct": 0.4
-      },
-      {
-        "code": "4684",
-        "name": "OBIC CO LTD",
-        "change_pct": -42.5,
-        "weight_pct": 1.31
-      },
-      {
-        "code": "6981",
-        "name": "MURATA MFG CO",
-        "change_pct": -33.3,
-        "weight_pct": 0.25
-      },
-      {
-        "code": "6098",
-        "name": "RECRUIT HLDGS CO L",
-        "change_pct": -31.6,
-        "weight_pct": 1.13
-      },
-      {
-        "code": "8015",
-        "name": "TOYOTA TSUSHO CORP",
-        "change_pct": -31.6,
-        "weight_pct": 0.21
+        "code": "5631",
+        "name": "JAPAN STEEL WORKS",
+        "change_pct": -23.1,
+        "weight_pct": 1.5
       }
     ],
     "cash_weight_pct": {
-      "prev": 3.59,
-      "last": 6.35
+      "prev": 6.35,
+      "last": 4.14
     }
   },
   "surge_candidates": [
@@ -83,7 +47,18 @@
       "shares_before": 5500.0,
       "shares_after": 6900.0,
       "weight_pct_after": 0.89,
-      "weight_pct_latest": 0.99
+      "weight_pct_latest": 0.98
+    },
+    {
+      "code": "7741",
+      "name": "HOYA CORP",
+      "surge_date": "2026-12-25",
+      "surge_pct": 200.0,
+      "quiet_days": 16,
+      "shares_before": 1100.0,
+      "shares_after": 3300.0,
+      "weight_pct_after": 2.15,
+      "weight_pct_latest": 2.15
     }
   ]
 }
