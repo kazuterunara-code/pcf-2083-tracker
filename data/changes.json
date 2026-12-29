@@ -1,7 +1,7 @@
 {
-  "data_fetched_at": "2026-12-28T07:50:43+00:00",
-  "prev_date": "2026-12-25",
-  "latest_date": "2026-12-28",
+  "data_fetched_at": "2026-12-29T07:50:38+00:00",
+  "prev_date": "2026-12-28",
+  "latest_date": "2026-12-29",
   "rules": {
     "daily_change_threshold_pct": 20.0,
     "quiet_band_pct": 3.0,
@@ -11,30 +11,11 @@
   },
   "daily": {
     "new": [],
-    "removed": [
-      {
-        "code": "5803",
-        "name": "FUJIKURA",
-        "prev_weight_pct": 0.01
-      }
-    ],
-    "changed": [
-      {
-        "code": "4661",
-        "name": "ORIENTAL LAND CO",
-        "change_pct": 184.2,
-        "weight_pct": 0.5
-      },
-      {
-        "code": "4507",
-        "name": "SHIONOGI & CO",
-        "change_pct": 49.6,
-        "weight_pct": 1.79
-      }
-    ],
+    "removed": [],
+    "changed": [],
     "cash_weight_pct": {
-      "prev": 4.14,
-      "last": 2.82
+      "prev": 2.82,
+      "last": 3.03
     }
   },
   "surge_candidates": [
@@ -58,7 +39,7 @@
       "shares_before": 5500.0,
       "shares_after": 6900.0,
       "weight_pct_after": 0.89,
-      "weight_pct_latest": 0.97
+      "weight_pct_latest": 0.98
     },
     {
       "code": "7741",
@@ -69,7 +50,7 @@
       "shares_before": 1100.0,
       "shares_after": 3300.0,
       "weight_pct_after": 2.15,
-      "weight_pct_latest": 2.36
+      "weight_pct_latest": 2.35
     }
   ]
 }
